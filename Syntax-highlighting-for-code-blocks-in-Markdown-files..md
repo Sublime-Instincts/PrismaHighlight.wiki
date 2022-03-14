@@ -37,4 +37,5 @@ contexts:
 
 2. Have a markdown file open & Use `View -> Syntax -> Open all with current extension as ...` & select `Markdown (Prisma)`
 
-![image](https://user-images.githubusercontent.com/34304644/158117365-73925ae8-8989-4345-8be8-43bd7d220c3a.png)
+![Screenshot 2022-03-14 120333-depositphotos-bgremover](https://user-images.githubusercontent.com/34304644/158123948-3be26177-cd85-41cd-b17f-7ce97db5b00a.png)
+
