@@ -1,0 +1,40 @@
+This package does not provide syntax highlighting for Prisma code blocks in Markdown files. But you can get it easily by following the given steps
+
+1. Copy the following code and save it in a file called `Markdown (Prisma).sublime-syntax` in the `User` directory.
+
+```yaml
+%YAML 1.2
+---
+file_extensions:
+  - md
+scope: text.html.md
+name: Markdown (Prisma)
+
+extends: Packages/Markdown/Markdown.sublime-syntax
+
+contexts:
+  fenced-syntaxes:
+    - meta_prepend: true
+    - include: fenced-prisma
+
+  fenced-prisma:
+    - match: |-
+         (?x)
+          {{fenced_code_block_start}}
+          ((?i:prisma))
+          {{fenced_code_block_trailing_infostring_characters}}
+      captures:
+        0: meta.code-fence.definition.begin.prisma.markdown-gfm
+        2: punctuation.definition.raw.code-fence.begin.markdown
+        5: constant.other.language-name.markdown
+      embed: scope:source.prisma
+      embed_scope: markup.raw.code-fence.prisma.markdown-gfm
+      escape: '{{code_fence_escape}}'
+      escape_captures:
+        0: meta.code-fence.definition.end.prisma.markdown-gfm
+        1: punctuation.definition.raw.code-fence.end.markdown
+```
+
+2. Have a markdown file open & Use `View -> Syntax -> Open all with current extension as ...` & select `Markdown (Prisma)`
+
+![image](https://user-images.githubusercontent.com/34304644/158117365-73925ae8-8989-4345-8be8-43bd7d220c3a.png)
