@@ -1,6 +1,6 @@
 This package does not provide syntax highlighting for Prisma code blocks in Markdown files. Once you have the `PrismaHighlight` package installed (which is important because it provides the scope needed by the syntax), follow the given steps:
 
-1. Copy the following code and save it in a file called `Markdown (Prisma).sublime-syntax` in the `User` directory. The `User` directory can be navigated to by using `Preferences -> Browse Packages ...` from the main menu. The name of the syntax can theoretically be anything, but it's named as `Markdown (Prisma)` just because it extends the default `Markdown` syntax with added support for `Prisma`.
+1. Copy the following syntax code and save it in a file called `Markdown (Prisma).sublime-syntax` in the `User` directory. The `User` directory can be navigated to by using `Preferences -> Browse Packages ...` from the main menu. The name of the syntax can theoretically be anything, but it's named as `Markdown (Prisma)` just because it extends the default `Markdown` syntax with added support for `Prisma`.
 
 ```yaml
 %YAML 1.2
